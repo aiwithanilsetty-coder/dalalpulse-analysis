@@ -1,0 +1,11 @@
+# Dalal Pulse
+
+> Real-time alerts and analysis of NSE (National Stock Exchange of India) company filings: quarterly results, orders, acquisitions, fund raises, penalties, dividends and other corporate announcements.
+
+Each page explains one filing within seconds of it being published: key facts, what it means, deal size against market value, price context, company background and links to the original exchange PDF. Figures are checked against the filing. Informational only, not investment advice.
+
+## Follow
+- Telegram (instant alerts): https://t.me/DalalPulse
+
+## Latest alerts
+- [Jindal Poly Films Limited (JINDALPOLY): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-13-JINDALPOLY-70.html): 2026-12-13
