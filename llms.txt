@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [Indian Oil Corporation Limited (IOC): MoU for Sustainable Aviation Fuel Adoption](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-IOC-118.html): 2026-12-14
 - [Patanjali Foods Limited (PATANJALI): Share Buyback Proposal](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-13-PATANJALI-89.html): 2026-12-13
 - [GMR AIRPORTS LIMITED (GMRAIRPORT): Monthly Traffic Updates](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-13-GMRAIRPORT-82.html): 2026-12-13
 - [Jindal Poly Films Limited (JINDALPOLY): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-13-JINDALPOLY-70.html): 2026-12-13
