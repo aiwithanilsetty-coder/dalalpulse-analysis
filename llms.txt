@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [UltraTech Cement Limited (ULTRACEMCO): Capacity Expansion](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-ULTRACEMCO-301.html): 2026-12-14
 - [Home First Finance Company India Limited (HOMEFIRST): Renewal of IRDAI Certificate of Registration](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-HOMEFIRST-294.html): 2026-12-14
 - [Apollo Hospitals Enterprise Limited (APOLLOHOSP): Land Acquisition for Hospital](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-APOLLOHOSP-287.html): 2026-12-14
 - [Capri Global Capital Limited (CGCL): Qualified Institutional Placement](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-CGCL-283.html): 2026-12-14
