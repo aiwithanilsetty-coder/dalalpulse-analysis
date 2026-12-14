@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [Gabriel India Limited (GABRIEL): Disruption of Operations](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-GABRIEL-267.html): 2026-12-14
 - [Dabur India Limited (DABUR): Incorporation of Step-Down Subsidiary](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-DABUR-266.html): 2026-12-14
 - [The Great Eastern Shipping Company Limited (GESHIP): Buyback Closure](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-GESHIP-194.html): 2026-12-14
 - [United Breweries Limited (UBL): Proprietary Malting Barley Variety Rights Secured](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-UBL-191.html): 2026-12-14
