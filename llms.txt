@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [HFCL Limited (HFCL): Promoter Acquisition of Shares](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-HFCL-407.html): 2026-12-15
 - [Adani Green Energy Limited (ADANIGREEN): Credit Rating Review](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-ADANIGREEN-397.html): 2026-12-15
 - [Le Travenues Technology Limited (IXIGO): Proposed Acquisition of Yatra](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-IXIGO-395.html): 2026-12-15
 - [Kalpataru Projects International Limited (KPIL): New Orders Received](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-KPIL-391.html): 2026-12-15
