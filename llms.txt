@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [Krishival Foods Limited (KRISHIVAL): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-KRISHIVAL-694.html): 2026-12-15
 - [Firstsource Solutions Limited (FSL): Credit Rating Upgrade](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-FSL-675.html): 2026-12-15
 - [Skipper Limited (SKIPPER): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-SKIPPER-655.html): 2026-12-15
 - [Sun Pharmaceutical Industries Limited (SUNPHARMA): Credit Rating](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-SUNPHARMA-634.html): 2026-12-15
