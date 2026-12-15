@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [Balkrishna Industries Limited (BALKRISIND): Credit Rating](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-BALKRISIND-633.html): 2026-12-15
 - [Wipro Limited (WIPRO): Subsidiary De-registration](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-WIPRO-625.html): 2026-12-15
 - [IIFL Finance Limited (IIFL): Credit Rating Reaffirmation](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-IIFL-623.html): 2026-12-15
 - [Grasim Industries Limited (GRASIM): Corporate Dossier Presentation](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-GRASIM-603.html): 2026-12-15
