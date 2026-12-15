@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [Swelect Energy Systems Limited (SWELECTES): Additional Investment in Subsidiaries](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-SWELECTES-741.html): 2026-12-15
 - [FSN E-Commerce Ventures Limited (NYKAA): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-NYKAA-738.html): 2026-12-15
 - [ICICI Bank Limited (ICICIBANK): Credit Rating](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-ICICIBANK-735.html): 2026-12-15
 - [Karur Vysya Bank Limited (KARURVYSYA): Credit Rating Intimation](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-KARURVYSYA-731.html): 2026-12-15
