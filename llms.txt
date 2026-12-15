@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [Vishnu Chemicals Limited (VISHNU): Subsidiary Closure](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-VISHNU-524.html): 2026-12-15
 - [L&T Technology Services Limited (LTTS): Order Win](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-LTTS-503.html): 2026-12-15
 - [TVS Motor Company Limited (TVSMOTOR): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-TVSMOTOR-474.html): 2026-12-15
 - [Crystal Crop Protection Limited (CRYSTALCP): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-CRYSTALCP-443.html): 2026-12-15
