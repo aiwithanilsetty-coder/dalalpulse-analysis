@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [GAIL (India) Limited (GAIL): Interim Dividend](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-GAIL-847.html): 2026-12-16
 - [UCO Bank (UCOBANK): Institutional Investors Meetings Cancelled](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-UCOBANK-828.html): 2026-12-16
 - [Samvardhana Motherson International Limited (MOTHERSON): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-MOTHERSON-820.html): 2026-12-16
 - [SKY GOLD AND DIAMONDS LIMITED (SKYGOLD): Subsidiary Investment / Rights Issue](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-SKYGOLD-812.html): 2026-12-16
@@ -57,4 +58,3 @@ Each page explains one filing within seconds of it being published: key facts, w
 - [Dabur India Limited (DABUR): Incorporation of Step-Down Subsidiary](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-DABUR-266.html): 2026-12-14
 - [The Great Eastern Shipping Company Limited (GESHIP): Buyback Closure](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-GESHIP-194.html): 2026-12-14
 - [United Breweries Limited (UBL): Proprietary Malting Barley Variety Rights Secured](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-UBL-191.html): 2026-12-14
-- [RITES Limited (RITES): Major Order Secured](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-RITES-171.html): 2026-12-14
