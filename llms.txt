@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [Ajax Engineering Limited (AJAXENGG): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-AJAXENGG-774.html): 2026-12-16
 - [Power Grid Corporation of India Limited (POWERGRID): Acquisition of Pune West Power Transmission Limited](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-POWERGRID-747.html): 2026-12-15
 - [Max Healthcare Institute Limited (MAXHEALTH): Litigation Update](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-MAXHEALTH-745.html): 2026-12-15
 - [Swelect Energy Systems Limited (SWELECTES): Additional Investment in Subsidiaries](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-15-SWELECTES-741.html): 2026-12-15
@@ -57,4 +58,3 @@ Each page explains one filing within seconds of it being published: key facts, w
 - [Indian Oil Corporation Limited (IOC): MoU for Sustainable Aviation Fuel Adoption](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-IOC-118.html): 2026-12-14
 - [Patanjali Foods Limited (PATANJALI): Share Buyback Proposal](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-13-PATANJALI-89.html): 2026-12-13
 - [GMR AIRPORTS LIMITED (GMRAIRPORT): Monthly Traffic Updates](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-13-GMRAIRPORT-82.html): 2026-12-13
-- [Jindal Poly Films Limited (JINDALPOLY): Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-13-JINDALPOLY-70.html): 2026-12-13
