@@ -8,6 +8,7 @@ Each page explains one filing within seconds of it being published: key facts, w
 - Telegram (instant alerts): https://t.me/DalalPulse
 
 ## Latest alerts
+- [HFCL Limited (HFCL): Promoter Share Acquisition](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-HFCL-1054.html): 2026-12-16
 - [Jio Financial Services Limited (JIOFIN): Regulatory Approvals Received for Investment](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-JIOFIN-1052.html): 2026-12-16
 - [NHPC Limited (NHPC): Scheme of Amalgamation Effective](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-NHPC-1045.html): 2026-12-16
 - [PI Industries Limited (PIIND): Credit Rating Revision](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-16-PIIND-1030.html): 2026-12-16
@@ -57,4 +58,3 @@ Each page explains one filing within seconds of it being published: key facts, w
 - [Titan Company Limited (TITAN): Allotment of Non-Convertible Debentures](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-TITAN-357.html): 2026-12-14
 - [Endurance Technologies Limited (ENDURANCE): Rumour Verification](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-ENDURANCE-345.html): 2026-12-14
 - [Gloster Limited (GLOSTERLTD): Amalgamation/Merger](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-GLOSTERLTD-325.html): 2026-12-14
-- [ITC Limited (ITC): Strategic Acquisition / Stake Purchase](https://aiwithanilsetty-coder.github.io/dalalpulse-analysis/a/2026-12-14-ITC-316.html): 2026-12-14
